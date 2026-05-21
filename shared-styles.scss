@@ -1,0 +1,27 @@
+/*
+ * Public bundle of dz-shared-styles for the embed test page.
+ *
+ * Mirrors dz-shared-styles/index.scss but omits typography/fonts.scss because
+ * the ABC-Social and GT-Alpina font files are commercial/trial cuts that
+ * can't be hosted on this public origin. The CSS variables in text-styles.scss
+ * declare the font stacks with system fallbacks (Helvetica / Times), so the
+ * page still renders sensibly without the brand typefaces.
+ *
+ * Recompile after upstream changes:
+ *   npx sass --load-path="C:/Users/dz-al/Projekte/dz-shared-styles" \
+ *            --style=compressed --no-source-map \
+ *            shared-styles.scss shared-styles.css
+ */
+
+@use "tokens";
+@use "typography/icons";
+@use "typography/text-styles";
+
+@forward "typography/typography-mixins";
+
+@use "components/button";
+@use "components/tab-buttons";
+@use "components/dropdown";
+@use "components/dropdown-labeled";
+@use "components/accordion";
+@use "components/tile";
