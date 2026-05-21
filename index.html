@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Investments Widget — Embed Test (GitHub Pages)</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        font-family: 'Be Vietnam Pro', 'Inter', system-ui, sans-serif;
+        background: #f5f6fa;
+        color: #181c44;
+      }
+      header {
+        max-width: 1200px;
+        margin: 0 auto 24px;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 1.25rem;
+      }
+      p {
+        margin: 0;
+        color: #455;
+        font-size: 0.9rem;
+      }
+      main {
+        max-width: 1200px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Investments Widget — Embed Test</h1>
+      <p>Loaded from GitHub Pages; calls the Railway API directly.</p>
+    </header>
+
+    <main>
+      <div
+        data-investments-widget
+        data-api-url="https://dzapi-production.up.railway.app/api"
+      ></div>
+    </main>
+
+    <link
+      rel="stylesheet"
+      href="https://dzapi-production.up.railway.app/widgets/investments/investments-widget.css"
+    />
+    <script src="https://dzapi-production.up.railway.app/widgets/investments/investments-widget.umd.js"></script>
+  </body>
+</html>
